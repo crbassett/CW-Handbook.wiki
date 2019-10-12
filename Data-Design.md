@@ -44,8 +44,8 @@ Jekyll establishes `collections` to group discrete kinds of content. The Jekyll 
 The proposed structure will be as follows
 
 ```
-_collections
-- authors
+collections
+- _authors
 -- bernard_clairvaux.md
 -- bernard_cluny.md
 -- gerhardt_p.md	
