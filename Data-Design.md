@@ -36,3 +36,34 @@ olearius_jg.md
 bernard_clairvaux.md
 bernard_cluny.md
 ```
+
+# File Structure
+
+Jekyll establishes `collections` to group discrete kinds of content. The Jekyll configuration file establishes the desired directory for each collection.
+
+The proposed structure will be as follows
+
+```
+collections
+- authors
+-- bernard_clairvaux.md
+-- bernard_cluny.md
+-- gerhardt_p.md	
+-- olearius_j.md
+-- olearius_jg.md
+-- ...
+- hymns
+-- a_mighty_fortress.md
+-- this_is_the_feast.md
+-- this_is_the_threefold.md
+-- ...
+- sources
+-- ...
+- translators
+-- ...
+- tunes
+-- bunessan.md
+-- christ_lag.md
+-- es_ist_das.md
+-- es_ist_ein.md
+```
