@@ -31,8 +31,8 @@ Author Examples:
 
 ```
 gerhardt_p.md	
-Olearius_j.md or olearius_johann.md	
-Olearius_jg.md or olearius_johannes.md
+olearius_j.md
+olearius_jg.md
 bernard_clairvaux.md
 bernard_cluny.md
 ```
