@@ -67,3 +67,39 @@ collections
 -- es_ist_das.md
 -- es_ist_ein.md
 ```
+
+# YAML Front Matter
+
+Jekyll uses a markup style called YAML for front matter. Jekyll reads the YAML front matter of each file and uses the data to build the finished website. One may think of the YAML front matter as roughly equivalent to fields in a database-driven website.
+
+The proposed YAML front matter keys are below.
+
+**Handbook Data**
+
+```
+title: The published, English name of the hymn
+original: The name of the hymn in its original language
+alternate: Alternate name(s) of the hymn
+section: The section in the pew edition where the hymn is located
+number: The hymn's number in the published pew edition
+text_author: Original author of the hymn text (use machine-readable key)
+text_translator: Translator of the hymn (use machine-readable key)
+text_source: Book or general source of a hymn (use machine-readable key)
+tune_name: Tune name associated with the hymn (use machine-readable key)
+tune_composer: Composer of the hymn tune (use machine-readable key)
+tune_source: Source of the hymn tune (use machine-readable key)
+setting_composer: Composer of musical setting of tune (use machine-readable key)
+setting_source:: Source of musical setting of tune (use machine-readable key_
+scripture: Scripture associated with the hymn. Uses array or string.
+bible_names: Used in CW93 Handbook. Comma-separated values?
+topics:	Comma-separated values
+```
+
+**Development Data**
+
+```
+layout: Jekyll layout (set default in `config.yml`)
+date: date last changed, update manually
+workflow: choose from a pre-defined list of workflow states
+devnote: Single string of development notes, used as needed
+```
