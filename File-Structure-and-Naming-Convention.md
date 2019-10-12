@@ -18,12 +18,21 @@ this_is_the_feast.md
 this_is_the_threefold.md
 ```
 
-Tune Examples:	bunessan.md
-	christ_lag.md
-	es_ist_das.md
-	es_ist_ein.md	
-Author Examples:	gerhardt_p.md	
-	Olearius_j.md or olearius_johann.md	
-	Olearius_jg.md or olearius_johannes.md
-	bernard_clairvaux.md
-	bernard_cluny.md
+Tune Examples:
+
+```
+bunessan.md
+christ_lag.md
+es_ist_das.md
+es_ist_ein.md
+```
+
+Author Examples:
+
+```
+gerhardt_p.md	
+Olearius_j.md or olearius_johann.md	
+Olearius_jg.md or olearius_johannes.md
+bernard_clairvaux.md
+bernard_cluny.md
+```
