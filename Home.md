@@ -1,1 +1,1 @@
-Welcome to the CW-Handbook wiki!
+The development version of the website is built off the latest commits to this repository and is available at https://master.d3tlpociqdd60v.amplifyapp.com.
