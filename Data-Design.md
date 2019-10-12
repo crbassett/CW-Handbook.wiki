@@ -39,12 +39,12 @@ bernard_cluny.md
 
 # File Structure
 
-Jekyll establishes `collections` to group discrete kinds of content. The Jekyll configuration file establishes the desired directory for each collection.
+Jekyll establishes `collections` to group discrete kinds of content. The Jekyll configuration file establishes the desired directory for each collection. An underscore `_` must prepend any `collection` directory.
 
 The proposed structure will be as follows
 
 ```
-collections
+_collections
 - authors
 -- bernard_clairvaux.md
 -- bernard_cluny.md
@@ -52,16 +52,16 @@ collections
 -- olearius_j.md
 -- olearius_jg.md
 -- ...
-- hymns
+- _hymns
 -- a_mighty_fortress.md
 -- this_is_the_feast.md
 -- this_is_the_threefold.md
 -- ...
-- sources
+- _sources
 -- ...
-- translators
+- _translators
 -- ...
-- tunes
+- _tunes
 -- bunessan.md
 -- christ_lag.md
 -- es_ist_das.md
