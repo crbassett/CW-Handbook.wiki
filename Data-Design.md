@@ -10,7 +10,7 @@ The organization of Markdown files and their naming conventions must be establis
 * If first name begins with the same letter, use full name or add middle initial
 * Book sources may use acronyms if easily memorable, or first word or two of the title.
 
-Hymn Examples:	
+**Hymn File Examples:**
 
 ```
 a_mighty_fortress.md
@@ -18,7 +18,7 @@ this_is_the_feast.md
 this_is_the_threefold.md
 ```
 
-Tune Examples:
+**Tune Examples:**
 
 ```
 bunessan.md
@@ -27,7 +27,7 @@ es_ist_das.md
 es_ist_ein.md
 ```
 
-Author Examples:
+**Author Examples:**
 
 ```
 gerhardt_p.md	
@@ -41,7 +41,7 @@ bernard_cluny.md
 
 Jekyll establishes `collections` to group discrete kinds of content. The Jekyll configuration file establishes the desired directory for each collection. An underscore `_` must prepend any `collection` directory.
 
-The proposed structure will be as follows
+The proposed structure will be as follows:
 
 ```
 collections
