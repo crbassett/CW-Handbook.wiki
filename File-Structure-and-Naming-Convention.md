@@ -12,9 +12,11 @@ The organization of Markdown files and their naming conventions must be establis
 
 Hymn Examples:	
 
-`a_mighty_fortress.md
+```
+a_mighty_fortress.md
 this_is_the_feast.md
-this_is_the_threefold.md`
+this_is_the_threefold.md
+```
 
 Tune Examples:	bunessan.md
 	christ_lag.md
