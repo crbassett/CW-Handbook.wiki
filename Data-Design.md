@@ -45,23 +45,24 @@ The proposed structure will be as follows:
 
 ```
 collections
--- _authors
+-- _persons
 ---- bernard_clairvaux.md
 ---- bernard_cluny.md
 ---- gerhardt_p.md	
 ---- olearius_j.md
 ---- olearius_jg.md
--- _hymns
+-- _texts
 ---- a_mighty_fortress.md
 ---- this_is_the_feast.md
 ---- this_is_the_threefold.md
--- _sources
--- _translators
 -- _tunes
 ---- bunessan.md
 ---- christ_lag.md
 ---- es_ist_das.md
 ---- es_ist_ein.md
+-- _sources
+---- ecl.md
+---- cw.md
 ```
 
 # YAML Front Matter
